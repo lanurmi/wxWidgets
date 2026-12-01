@@ -42,6 +42,10 @@
     #endif
 #endif
 
+// Pretend wx/private/warnsuppress.h is already included, as we
+// do not want to use the suppressions in this file.
+#define WX_PRIVATE_WARNSUPPRESS_INCLUDED
+
 // We have to include this one first in order to check for wxUSE_XXX below.
 #include "wx/setup.h"
 
