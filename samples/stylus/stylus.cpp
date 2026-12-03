@@ -10,6 +10,10 @@
 #include "wx/wx.h"
 #include "wx/dcbuffer.h"
 
+// Suppress some warnings commonly suppressed within wxWidgets.
+// Do not use this header in your own applications.
+#include "wx/warnsuppress.h"
+
 #include <deque>
 
 // Define a new application

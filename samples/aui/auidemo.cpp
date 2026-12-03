@@ -7,9 +7,12 @@
 // Licence:     wxWindows Library Licence, Version 3.1
 ///////////////////////////////////////////////////////////////////////////////
 
+// Suppress some warnings commonly suppressed within wxWidgets.
+// Do not use this header in your own applications.
+#include "wx/warnsuppress.h"
+
 // For compilers that support precompilation, includes "wx/wx.h".
 #include "wx/wxprec.h"
-
 
 #include "wx/app.h"
 #include "wx/grid.h"
