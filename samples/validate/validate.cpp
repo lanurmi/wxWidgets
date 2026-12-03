@@ -16,6 +16,10 @@
 // For compilers that support precompilation, includes "wx/wx.h".
 #include "wx/wxprec.h"
 
+// Suppress some warnings commonly suppressed within wxWidgets.
+// Do not use this header in your own applications.
+#include "wx/private/warnsuppress.h"
+
 #ifndef WX_PRECOMP
     #include "wx/wx.h"
 #endif // WX_PRECOMP

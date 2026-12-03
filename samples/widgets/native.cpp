@@ -19,6 +19,10 @@
 // for compilers that support precompilation, includes "wx/wx.h".
 #include "wx/wxprec.h"
 
+// Suppress some warnings commonly suppressed within wxWidgets.
+// Do not use this header in your own applications.
+#include "wx/private/warnsuppress.h"
+
 
 // this file is included from native.mm which ensures that it is compiled as
 // Objective C++, but it's also still compiled by the makefiles directly as C++
