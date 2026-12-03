@@ -84,12 +84,6 @@
     /*  in our code... one day someone should go and fix them but until then... */
 #   pragma warning(disable:4244)    /*  conversion from double to float */
 
-    /*
-        TODO: this warning should really be enabled as it can be genuinely
-              useful, check where does it occur in wxWidgets
-     */
-    #pragma warning(disable: 4127) /*  conditional expression is constant */
-
     /* There are too many false positives for this one, particularly when
        using templates like wxVector<T> */
     /* class 'foo' needs to have dll-interface to be used by clients of
