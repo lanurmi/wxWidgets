@@ -17,6 +17,10 @@
 
 #include "wx/wxprec.h"
 
+// Suppress some warnings commonly suppressed within wxWidgets.
+// Do not use this header in your own applications.
+#include "wx/warnsuppress.h"
+
 
 #if !wxUSE_TREELISTCTRL
     #error "wxUSE_TREELISTCTRL must be 1 for this sample."

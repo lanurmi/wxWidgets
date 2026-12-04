@@ -9,6 +9,10 @@
 
 #include "wx/wxprec.h"
 
+// Suppress some warnings commonly suppressed within wxWidgets.
+// Do not use this header in your own applications.
+#include "wx/warnsuppress.h"
+
 
 #ifndef WX_PRECOMP
     #include "wx/wx.h"
