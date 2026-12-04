@@ -21,7 +21,7 @@
 
 // Suppress some warnings commonly suppressed within wxWidgets.
 // Do not use this header in your own applications.
-#include "wx/private/warnsuppress.h"
+#include "wx/warnsuppress.h"
 
 
 // this file is included from native.mm which ensures that it is compiled as
