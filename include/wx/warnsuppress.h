@@ -1,6 +1,7 @@
 /*
- *  Name:        wx/private/warnsuppress.h
+ *  Name:        wx/warnsuppress.h
  *  Purpose:     Global compiler warning suppressions for building wx
+ *  Author:
  *  Created:     2026-12-01
  *  Licence:     wxWindows licence
  */
@@ -12,8 +13,8 @@
 
  /* THIS IS A C FILE, DON'T USE C++ FEATURES (IN PARTICULAR COMMENTS) IN IT */
 
-#ifndef WX_PRIVATE_WARNSUPPRESS_INCLUDED
-#define WX_PRIVATE_WARNSUPPRESS_INCLUDED
+#ifndef WX_WARNSUPPRESS_INCLUDED
+#define WX_WARNSUPPRESS_INCLUDED
 
 /* all of these were originally in wx/defs.h */
 #ifdef _MSC_VER
@@ -54,4 +55,4 @@
 
 #endif /* _MSC_VER */
 
-#endif /* WX_PRIVATE_WARNSUPPRESS_INCLUDED */
+#endif /* WX_WARNSUPPRESS_INCLUDED */

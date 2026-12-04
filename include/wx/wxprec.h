@@ -13,7 +13,7 @@
 // included here in wxprec.h, regardless of PCH status, just because
 // wxprec.h is included by virtually all of wx's own .cpp files
 #ifdef WXBUILDING
-#include "wx/private/warnsuppress.h"
+#include "wx/warnsuppress.h"
 #endif
 
 // check if to use precompiled headers: do it for MSVC unless explicitly

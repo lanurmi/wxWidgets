@@ -12,7 +12,7 @@
 #include <limits.h>
 #include <string.h>
 #include "wx/defs.h"
-#include "wx/private/warnsuppress.h"
+#include "wx/warnsuppress.h"
 
 #if wxUSE_APPLE_IEEE
 
